@@ -1,33 +1,22 @@
 # Timelock dApp for Parental Allowance
-i) SMART CONTRACTS
-- 3 contracts in total
-- 2 contracts in 'contracts' folder to be deployed locally
-- 1 contract in 'Chainlink contract' folder. 
+This project consists of three smart contracts in total. Two smart contracts are located in the "contracts" folder and are deployed locally. One smart contract is located in the "Chainlink contract" folder and is deployed using Chainlink Automation.
 
-ii) PROCEDURES TO DEPLOY CHAINLINK CONTRACT ON ETHEREUM SEPOLIA TESTNET
-- Open Remix
-- Paste the contract there
-- Choose Injected Provider - Metamask
-- Connect to Sepolia ETH metamask wallet
-- Deploy contract
-- Pay the fee
-- Go to https://automation.chain.link/
-- Register new Upkeep
-- Choose time-based upkeep
-- Enter contract address
-- Enter abi
-- Select the 'request' function to be called by Chainlink Upkeep
-- Choose to upkeep every 1 minute using CRON expression
-- Give upkeep a name
-- Place Link Tokens into Link Balance
-- Register Upkeep
+Procedures to Deploy the Chainlink Contract on the Ethereum Sepolia Testnet
 
-iii) PROCEDURES TO DEPLOY THE OTHER 2 SMART CONTRACTS ON GANACHE & INTERACT WITH THE DAPP
-- Do not need to 'truffle compile' and 'truffle test' as they have already been done
-- In command line, write 'truffle migrate' in the 'TimelockDApp Final Submission' directory
-- Copy the 2 contract addresses into the .js files in the js folder and the login.html and register.html files
-- In command line, go to the 'src' folder and enter 'node myserver14.js'
-- In browser, enter '127.0.0.1:5000'
-- Use the DAPP, ensuring that you do connect to a few wallets from Ganache
+Open Remix and paste the Chainlink smart contract into the editor. Select Injected Provider – MetaMask as the environment and connect to a MetaMask wallet configured for the Sepolia ETH testnet. Deploy the contract and confirm the transaction fee.
 
-IMPORTANT NOTE: To view the design of each web page, it is important to start Node.js first (review the myserver14.js to understand this). Do not click directly into the .html and .css files
+After deployment, go to https://automation.chain.link/
+ and register a new Upkeep. Choose time-based upkeep and enter the deployed contract address along with the contract ABI. Select the "request" function to be executed by Chainlink Upkeep. Configure the upkeep to run every 1 minute using a CRON expression, assign a name to the upkeep, and fund it with LINK tokens. Complete the upkeep registration.
+
+Procedures to Deploy the Other Two Smart Contracts on Ganache and Run the dApp
+
+There is no need to run "truffle compile" or "truffle test" as these steps have already been completed. In the command line, navigate to the "TimelockDApp Final Submission" directory and run "truffle migrate".
+
+Copy the deployed contract addresses into the relevant JavaScript files in the js folder, as well as into the login.html and register.html files. Next, navigate to the "src" folder and start the Node.js server by running "node myserver14.js".
+
+Open a browser and go to http://127.0.0.1:5000
+ to access the dApp. When testing the application, ensure that multiple wallets from Ganache are connected.
+
+Important Note
+
+To properly view and interact with the web application, the Node.js server must be running. Do not open the HTML or CSS files directly, as the application depends on the server configuration defined in myserver14.js.
